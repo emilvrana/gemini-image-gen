@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gemini-image-gen"
+version = "0.1.0"
+description = "Generate and edit images with the Gemini API from the command line"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Emil Vrána" }]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+gemini-image-gen = "gemini_image_gen:main"
+
+[tool.setuptools]
+py-modules = ["gemini_image_gen"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
